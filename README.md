@@ -9,9 +9,9 @@ than reproducing the complete risk tube framework, this project focuses on
 Bayesian uncertainty quantification.
 
 The project investigates two experimental questions:
-• Experiment 1: Can approximate Bayesian inference improve predictive
-uncertainty and calibration without sacrificing classification performance?
-• Experiment 2: Can conformal prediction provide reliable and efficient
-prediction sets when combined with Bayesian inference?
-This report presents the baseline model and Experiment 1 and Experiment
-2.
+
+• Experiment 1: Can approximate Bayesian inference improve predictive uncertainty and calibration without sacrificing classification performance?
+
+• Experiment 2: Can conformal prediction provide reliable and efficient prediction sets when combined with Bayesian inference?
+
+This report presents the baseline model and Experiment 1 and Experiment 2.
